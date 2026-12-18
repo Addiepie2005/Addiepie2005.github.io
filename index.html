@@ -810,6 +810,39 @@
       mix-blend-mode: multiply;
     }
 
+    .art-caption {
+  padding: 0.85rem 1.1rem 1rem;
+  background: var(--panel-bg);
+}
+
+    /* =============================================
+       ART CAPTIONS
+    ============================================= */
+
+    .art-caption .cap-project {
+      display: inline-block;
+      font-size: 0.62rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: var(--teal-dark);
+      color: var(--white);
+      padding: 2px 8px;
+      margin-bottom: 0.4rem;
+    }
+
+    .art-caption h3 {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 1.4rem;
+      letter-spacing: 2px;
+      line-height: 1.1;
+      margin-bottom: 0.25rem;
+    }
+
+    .art-caption p {
+      font-size: 0.85rem;
+      line-height: 1.55;
+    }
+
 
     /* =============================================
        FUN FACTS
@@ -1186,7 +1219,7 @@
       <!-- Art stamp -->
       <div class="panel panel--dots" style="display:flex; flex-direction:column; justify-content:center; min-height:150px;">
         <span class="stamp">ART</span>
-        <span class="stamp-sub">pixel artist · illustrator</span>
+        <span class="stamp-sub">character artist · illustrator</span>
       </div>
 
       <!-- Gallery -->
@@ -1194,33 +1227,105 @@
         <span class="panel-num">03</span>
         <h2>The Art</h2>
           <p>
-            Here's some of the art I've made over the years!
+            Here's some of design work I've done for personl and professional projects.
           </p>
       </section>
 
-      <div class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
-        <img src="drivers.png" alt="Drivers" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
-      </div>
+      <!-- ========== HOUSE HAUNTERS ========== -->
+      <figure class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
+        <img src="house_haunters_process.jpg" alt="House Haunters character process: first pass, initial sketch, final design" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
+        <figcaption class="art-caption">
+          <span class="cap-project">House Haunters · Unity · In development</span>
+          <h3>Cast Design Process</h3>
+          <p>The supporting cast for my in-progress Unity game about real estate for ghosts, taken from first-pass ideas to final designs. I pushed for strong shape contrast so each character felt entirely unique. (Done in Procreate)</p>
+        </figcaption>
+      </figure>
 
-      <div class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
-        <img src="mythology.png" alt="Mythology" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
-      </div>
+      <figure class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
+        <img src="house_haunters_blanche_office.png" alt="House Haunters: Blanche Le Blanc at her desk" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
+        <figcaption class="art-caption">
+          <span class="cap-project">House Haunters · Unity · In development</span>
+          <h3>Blanche Le Blanc</h3>
+          <p>A character from my game House Haunters in her environment, with the dialogue box and UI layout designed alongside the art. (Done in Procreate)</p>
+        </figcaption>
+      </figure>
 
-            <div class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
-        <img src="homes.png" alt="Homes" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
-      </div>
+      <!-- ========== MAGES STUDIO ========== -->
+      <figure class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
+        <img src="mages_char_design.png" alt="Mages Studio pixel art character sprites, turnarounds and close ups" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
+        <figcaption class="art-caption">
+          <span class="cap-project">Mages Studio · Internship · Summer 2025</span>
+          <h3>Pixel Character Sprites</h3>
+          <p>A cast of game-ready sprites with 4-direction turnarounds and close-up portraits for an educational decision-tree game. The main idea was to give each miner a different light source on their helmets, giving them each a unique charm. (Done in Pixel Studio)</p>
+        </figcaption>
+      </figure>
 
-      <div class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
-        <img src="comic.png" alt="Comic" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
-      </div>
+      <!-- ========== ACM x POP MART HACKATHON ========== -->
+      <figure class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
+        <img src="tritubu_process.jpg" alt="Merman bunny character process, from sketch to final" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
+        <figcaption class="art-caption">
+          <span class="cap-project">ACM Hackathon · Pop Mart theme</span>
+          <h3>King Tritubu</h3>
+          <p>A collectible-style mascot designed for ACM's Pop Mart–themed hackathon. I explored poses and expressions in the sketches and took to Figma for the final design and color. (Done in Figma and Procreate)</p>
+        </figcaption>
+      </figure>
 
-      <div class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
-        <img src="life-draw.png" alt="Life Drawing" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
-      </div>
+      <!-- ========== MYTHOLOGY ========== -->
+      <figure class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
+        <img src="mythology_poses.jpg" alt="Mythology character action poses" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
+        <figcaption class="art-caption">
+          <span class="cap-project">Mythology · Original Story</span>
+          <h3>Action Poses</h3>
+          <p>Dynamic poses for the mythology cast, meant to explore their fighting styles and personality. (Done in Procreate)</p>
+        </figcaption>
+      </figure>
 
-      <div class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
-        <img src="painting.png" alt="Painting" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
-      </div>
+      <figure class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
+        <img src="mythology_lineup.png" alt="Mythology character lineup" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
+        <figcaption class="art-caption">
+          <span class="cap-project">Mythology · Original Story</span>
+          <h3>Character Lineup</h3>
+          <p>Four characters from different mythologies drawn at a shared scale. Costume design and shapes were intended to make them recognizable but modern. (Done in Procreate)</p>
+        </figcaption>
+      </figure>
+
+      <figure class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
+        <img src="mythology_enviro_art.png" alt="Mythology: Viking house and sheep designs" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
+        <figcaption class="art-caption">
+          <span class="cap-project">Mythology · Original Story</span>
+          <h3>Viking House &amp; Sheep</h3>
+          <p>A raised home built from repurposed boat parts, shown from three angles with design callouts, plus a flock of sheep for my mythology story. Props and creatures built to fit the same world and complement my characters. (Done in Procreate)</p>
+        </figcaption>
+      </figure>
+
+      <!-- ========== RACING DRIVERS ========== -->
+      <figure class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
+        <img src="drivers_char_sheet.png" alt="Racing drivers character sheet: Laylee and Chantelle" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
+        <figcaption class="art-caption">
+          <span class="cap-project">Racing Drivers · Original Story</span>
+          <h3>Laylee &amp; Chantelle</h3>
+          <p>Character sheets for two rival racers, with expressions, outfits, and custom helmets that reflect each driver's identity. Contrasting shapes, physique, and posture set their personalities apart. (Done in Procreate)</p>
+        </figcaption>
+      </figure>
+
+      <figure class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
+        <img src="laylee_turnaround.jpg" alt="Laylee character turnaround from front, side, and back" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
+        <figcaption class="art-caption">
+          <span class="cap-project">Racing Drivers · Original Story</span>
+          <h3>Laylee Turnaround</h3>
+          <p>A full turnaround to keep Laylee's silhouette, proportions, and details consistent from every angle. (Done in Procreate)</p>
+        </figcaption>
+      </figure>
+
+      <!-- ========== EARLIER WORK ========== -->
+      <figure class="panel panel--wide" style="background: var(--white); padding: 0; overflow: hidden;">
+        <img src="devils_sheet.jpg" alt="Earlier work: devil character designs" style="width:100%; display:block; border-bottom: 2px solid var(--ink);">
+        <figcaption class="art-caption">
+          <span class="cap-project">Earlier Work</span>
+          <h3>Devil Designs</h3>
+          <p>An earlier character sheet pushing a range of silhouettes and personalities within one theme. (Done in Procreate)</p>
+        </figcaption>
+      </figure>
 
       <section class="panel panel--wide panel--ink" id="contact">
       <span class="panel-num" style="color:rgba(240,232,204,0.25);">04</span>
@@ -1357,7 +1462,7 @@
      JAVASCRIPT
 ============================================= -->
 <script>
-  const DEFAULT_PATH = 'code';
+  const DEFAULT_PATH = 'art';
   let currentPath = localStorage.getItem('portfolioPath') || DEFAULT_PATH;
 
   const flipper  = document.getElementById('flipper');
