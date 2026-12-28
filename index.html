@@ -945,6 +945,18 @@
         grid-template-columns: repeat(2, 1fr) !important;
       }
     }
+
+    .projects-grid.projects-scroll {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    padding: 4px 8px 14px 4px; /* room for hover shadows and scrollbar */
+  }
+
+  .projects-scroll .project-card {
+    flex: 0 0 240px;
+    scroll-snap-align: start;
+  }
     
 
   </style>
@@ -1099,7 +1111,7 @@
       <section class="panel panel--wide">
         <span class="panel-num">03</span>
         <h2>The Work</h2>
-        <div class="projects-grid">
+        <div class="projects-grid projects-scroll" tabindex="0" aria-label="Projects, scroll sideways for more">
 
           <!-- SmartCookie -->
           <div class="project-card">
@@ -1113,6 +1125,22 @@
                 <p>An extension that helps students by instantly finding them relevant YouTube videos based on the text on their browser.</p>
                 <span class="tag">DiamondHacks</span>
                 <span class="tag">HTML/CSS/JavaScript</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Ray Tracer -->
+          <div class="project-card">
+            <a href="npr-raytracer.html">
+              <div class="thumb">
+                <video src="npr-halftone.mp4" aria-label="Halftone ray tracer render" autoplay loop muted playsinline style="width:100%; height:100%; object-fit:cover;"></video>
+              </div>
+              <div class="card-body">
+                <h3>NPR Ray Tracer</h3>
+                <span class="project-role">Role: team of 2 · CSE 167 final</span>
+                <p>A GPU ray tracer with four art styles: halftone, contour, cel and dithering.</p>
+                <span class="tag">Slang</span>
+                <span class="tag">Graphics</span>
               </div>
             </a>
           </div>
@@ -1462,7 +1490,7 @@
      JAVASCRIPT
 ============================================= -->
 <script>
-  const DEFAULT_PATH = 'art';
+  const DEFAULT_PATH = 'code';
   let currentPath = localStorage.getItem('portfolioPath') || DEFAULT_PATH;
 
   const flipper  = document.getElementById('flipper');

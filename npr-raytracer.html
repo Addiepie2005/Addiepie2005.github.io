@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Non-Photorealistic Ray Tracer | Addison Abrar</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Special+Elite&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #fff; color: #1c1610; font-family: 'Special Elite', serif; line-height: 1.7; }
+    main { max-width: 1200px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+    h1, h2, .back { font-family: 'Bebas Neue', sans-serif; letter-spacing: 3px; line-height: 1.05; }
+    h1 { font-size: clamp(2.8rem, 8vw, 5rem); margin: 1rem 0 .5rem; }
+    h2 { font-size: 2rem; }
+    .back { color: #1e7a8a; font-size: 1.2rem; }
+    .intro { max-width: 65ch; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin: 2rem 0; }
+    figure, .note { border: 1.5px solid #1c1610; box-shadow: 3px 3px 0 #1c1610; background: #faf4e4; }
+    figure video { display: block; width: 100%; aspect-ratio: 4/3; object-fit: contain; background: #fff; border-bottom: 1.5px solid #1c1610; }
+    figcaption, .note { padding: 1rem 1.2rem; }
+    .note { margin-top: 1.4rem; background: #d8f4f8; }
+    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">Back to portfolio</a>
+    <h1>Non-Photorealistic Ray Tracer</h1>
+    <p class="intro">For our CSE 167 final project (team of 2, Fall 2026), we extended our GPU ray tracer, written in Slang, to draw the same kind of 3D scene in four artistic styles.</p>
+
+    <div class="grid">
+      <figure>
+        <video src="npr-halftone.mp4" aria-label="Bunny scene rendered as a comic-style halftone print" autoplay loop muted playsinline></video>
+        <figcaption><h2>Halftone</h2><p>A vintage comic look. Each pixel's color is converted to cyan, magenta, yellow and black, then printed as dot grids at different angles.</p></figcaption>
+      </figure>
+      <figure>
+        <video src="npr-contour.mp4" aria-label="Bunny scene rendered as an outline sketch" autoplay loop muted playsinline></video>
+        <figcaption><h2>Contour lines</h2><p>A quick sketch look. Extra rays around each pixel find where objects or depths change.</p></figcaption>
+      </figure>
+      <figure>
+        <video src="npr-cel.mp4" aria-label="Bunny scene rendered with cel shading" autoplay loop muted playsinline></video>
+        <figcaption><h2>Cel shading</h2><p>Flat cartoon tones with a highlight and rim light.</p></figcaption>
+      </figure>
+      <figure>
+        <video src="npr-dither.mp4" aria-label="Bunny scene rendered with black and white dithering" autoplay loop muted playsinline></video>
+        <figcaption><h2>Dithering</h2><p>Light and shadow drawn in black and white using a 4×4 Bayer matrix pattern.</p></figcaption>
+      </figure>
+    </div>
+
+    <section class="note">
+      <h2>Fixing the contour lines</h2>
+      <p>Our first version looked for surfaces seen edge-on. Some lines came out thick, others thin and flickery, and the floor turned black. After reading a research paper on line rendering, we cast 8 extra rays around each pixel and compared which objects they hit and how deep.</p>
+    </section>
+    <section class="note">
+      <h2>My part</h2>
+      <p>My partner and I pair programmed the 3D ray tracer. For the rendering styles, I wrote all the code for the halftone and contour line renderers.</p>
+    </section>
+  </main>
+</body>
+</html>
